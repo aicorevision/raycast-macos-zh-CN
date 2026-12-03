@@ -1,6 +1,6 @@
 # Raycast macOS 简体中文一键安装
 
-适用于 Apple Silicon Mac。本分叉读取本机已安装的 Raycast 版本和资源指纹，在本地生成对应的汉化。**实机验证版本为 2.14.0.0。**
+适用于 Apple Silicon Mac。本分叉读取本机已安装的 Raycast 版本和资源指纹，在本地生成对应的汉化。**本次发行版为 adaptive-v1.1.0，已在 Raycast 2.15.0.0 实机验证。** 新增 28 条译文，涵盖听写、股票行情和浏览器教程等界面。
 
 1. 到 [GitHub Releases](https://github.com/aicorevision/raycast-macos-zh-CN/releases/latest) 下载 **raycast-zh-cn-one-click-macos-arm64.zip**。
 2. 完整解压，双击 **安装汉化.command**。安装器自动生成资源、备份、替换界面文案并重新打开 Raycast。
@@ -27,7 +27,7 @@ Windows 和 macOS 从这个仓库读取同一份已复核界面词库与商店�
 
 社区维护的简体中文汉化。请按系统和 Raycast 的完整版本选择安装包。
 
-**[下载最新版汉化包](https://github.com/zwjtano/raycast-macos-zh-CN/releases/latest)** · [安装教程](#安装教程) · [恢复原版](#恢复与更新) · [插件列表](#插件汉化列表) · [常见问题](#常见问题)
+**[下载上游 2.11.1.0 固定版](https://github.com/zwjtano/raycast-macos-zh-CN/releases/tag/v2.11.1.0)** · [安装教程](#安装教程) · [恢复原版](#恢复与更新) · [插件列表](#插件汉化列表) · [常见问题](#常见问题)
 
 | 项目 | 支持情况 |
 | --- | --- |
